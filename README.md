@@ -11,13 +11,13 @@ In Xcode, choose **File > Add Package Dependencies…**, enter
 your app target. Or, in a `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/KiiCorp/KiiCloudSDK-iOS", exact: "2.8.0-rc.1"),
+.package(url: "https://github.com/KiiCorp/KiiCloudSDK-iOS", exact: "2.8.0-rc.2"),
 ```
 
 and depend on `.product(name: "KiiCloud", package: "KiiCloudSDK-iOS")`.
 Then `import KiiSDK` (Swift) or `#import <KiiSDK/KiiSDK.h>` (Objective-C).
 
-Requires iOS 15.0 or later. Pre-release versions such as `2.8.0-rc.1` are only
+Requires iOS 15.0 or later. Pre-release versions such as `2.8.0-rc.2` are only
 used when you ask for them exactly; version ranges pick stable releases.
 
 Release notes and the breaking changes of each version are on the
