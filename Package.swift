@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "KiiSDK",
-            url: "https://github.com/KiiCorp/KiiCloudSDK-iOS/releases/download/v2.8.0-rc.2/KiiSDK.xcframework.zip",
-            checksum: "a7d8a1ad9bb0b0a241856bd97caa67691b89410285d9d44db920a8e82ae64e95"
+            url: "https://github.com/KiiCorp/KiiCloudSDK-iOS/releases/download/v3.0.0-rc.3/KiiSDK.xcframework.zip",
+            checksum: "303f1bc7fb0f240a00465570cc8fa7ded2f428c6cf47bee10c49a1b6265f8689"
         ),
     ]
 )
